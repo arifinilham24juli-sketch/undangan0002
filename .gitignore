@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+*.swp
+*.swo
+
+# Build output (if any)
+dist/
+.vercel/
